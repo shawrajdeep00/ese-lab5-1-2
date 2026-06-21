@@ -1,0 +1,20 @@
+# Vivado generated files
+.Xil/
+*.jou
+*.log
+*.str
+*.zip
+*.dcp
+
+# Generated Vivado output directories
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+*.swp
